@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"which netlify 2>/dev/null || npm list -g netlify-cli 2>/dev/null\",\"description\":\"Check if Netlify CLI is installed\"}",
+  "error": "Exit code 1\nnetlify not found\n/Users/romka/.nvm/versions/node/v20.12.2/lib\n└── (empty)",
+  "timestamp": "2026-06-25T00:51:00.452Z",
+  "retry_count": 1
+}
